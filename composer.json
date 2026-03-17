@@ -1,0 +1,48 @@
+{
+    "name": "chimpmatic/mailchimp-audience-finder",
+    "description": "Find your Mailchimp Audience ID and merge fields using your API key. Zero config, one method call.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "mailchimp",
+        "audience-id",
+        "list-id",
+        "merge-fields",
+        "merge-tags",
+        "contact-form-7",
+        "wordpress"
+    ],
+    "homepage": "https://chimpmatic.com",
+    "authors": [
+        {
+            "name": "Chimpmatic",
+            "email": "hello@chimpmatic.com",
+            "homepage": "https://chimpmatic.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/chimpmatic/mailchimp-audience-finder/issues",
+        "source": "https://github.com/chimpmatic/mailchimp-audience-finder"
+    },
+    "require": {
+        "php": ">=8.5",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chimpmatic\\AudienceFinder\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Chimpmatic\\AudienceFinder\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
